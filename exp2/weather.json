@@ -1,0 +1,20 @@
+[
+    {
+        "city":"Bangalore",
+        "temperature": 30,
+        "humidity": 70,
+        "condition": "Sunny"
+    },
+    {
+        "city":"Mumbai",
+        "temperature": 32,
+        "humidity": 80,
+        "condition": "Rainy"
+    },
+    {
+        "city":"Delhi",
+        "temperature": 35,
+        "humidity": 60,
+        "condition": "Hot"
+    }
+]
